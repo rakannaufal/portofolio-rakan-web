@@ -18,3 +18,7 @@ Vercel Web Analytics is initialized in `src/main.ts` using `@vercel/analytics`. 
 ## CV download
 
 The About section downloads `public/CV_M_Rakan_Naufal.pdf`. Replace this file to update the downloadable CV, keeping its filename unchanged.
+
+## Motion project media
+
+The DR67COFFE project uses `public/project/dr67coffe.webp` as its poster and loads `public/project/dr67coffe.mp4` only on play. Keep the player source in H.264/AAC MP4 with fast-start enabled for browser compatibility.

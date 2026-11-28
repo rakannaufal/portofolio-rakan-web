@@ -1447,7 +1447,7 @@ ol {
   display: grid;
   grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.76fr) minmax(0, 0.8fr);
   grid-template-areas:
-    "fullstack ai tools"
+    "fullstack motion tools"
     "fullstack prompt tools";
   gap: 1rem;
   margin-top: 3rem;
@@ -1476,8 +1476,8 @@ ol {
   min-height: 31rem;
   background: linear-gradient(145deg, rgb(24 47 57 / 0.95), var(--surface));
 }
-.stack-cell-ai {
-  grid-area: ai;
+.stack-cell-motion {
+  grid-area: motion;
 }
 .stack-cell-prompt {
   grid-area: prompt;
@@ -1981,7 +1981,7 @@ ol {
   .stack-constellation {
     grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
     grid-template-areas:
-      "fullstack ai"
+      "fullstack motion"
       "fullstack prompt"
       "tools tools";
   }
@@ -2088,7 +2088,7 @@ ol {
 
   .stack-cell,
   .stack-cell-fullstack,
-  .stack-cell-ai,
+  .stack-cell-motion,
   .stack-cell-prompt,
   .stack-cell-tools {
     grid-area: auto;
@@ -2629,7 +2629,7 @@ body::before {
 
 .stack-cell,
 .stack-cell-fullstack,
-.stack-cell-ai,
+.stack-cell-motion,
 .stack-cell-prompt,
 .stack-cell-tools {
   min-height: 14rem;

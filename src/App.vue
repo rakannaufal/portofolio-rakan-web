@@ -1,18 +1,26 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from "vue";
 import GithubContributions from "./components/GithubContributions.vue";
+import ProjectFilm from "./components/ProjectFilm.vue";
 import Reveal from "./components/Reveal.vue";
 import { useReducedMotion } from "./composables/useReducedMotion";
 
 type Language = "en" | "id";
 type Theme = "dark" | "light";
 
+const dr67coffeFilm = {
+  src: "/project/dr67coffe.mp4",
+  poster: "/project/dr67coffe.webp",
+  captions: "/project/dr67coffe-id.vtt",
+  duration: "1:07",
+} as const;
+
 const copy = {
   en: {
     meta: {
-      title: "M Rakan Naufal | Fullstack Developer, AI Engineer & Prompt Engineer",
+      title: "M Rakan Naufal | Fullstack Developer, Motion Designer & Prompt Engineer",
       description:
-        "Portfolio of M Rakan Naufal, Fullstack Developer, AI Engineer, and Prompt Engineer.",
+        "Portfolio of M Rakan Naufal, Fullstack Developer, Motion Designer, and Prompt Engineer.",
     },
     nav: {
       about: "About",
@@ -32,23 +40,23 @@ const copy = {
       dark: "Dark",
     },
     hero: {
-      headline: ["Building fullstack products,", "intelligent systems, and better prompts."],
+      headline: ["Building digital products,", "designing in motion."],
       summary:
-        "I combine fullstack engineering, AI systems, and prompt engineering to turn complex problems into useful digital products.",
+        "I work across fullstack development, motion design, and prompt engineering.",
       projects: "View Projects",
       contact: "Contact Me",
     },
     about: {
       rail: "About",
-      title: "Fullstack systems and intelligent products, built with intent.",
-      lead: "I am a Fullstack Developer, AI Engineer, and Prompt Engineer focused on building modern digital products and integrating artificial intelligence into practical solutions. I connect creative design, complex system logic, and generative AI to solve real-world problems and create meaningful user experiences.",
+      title: "Fullstack development and motion design.",
+      lead: "I am a Fullstack Developer, Motion Designer, and Prompt Engineer. I build digital products and design motion pieces that make ideas easier to understand. I use generative AI where it helps the work.",
       body: "My approach is driven by curiosity and hypothesis-based thinking. When developing a product or feature, I question assumptions, formulate hypotheses, and validate them through experimentation, feedback, and real world results. This helps me make informed decisions and build solutions with a clear purpose.\n\nI am attentive to the environment around me from user needs and team dynamics to changing business priorities. This awareness helps me identify challenges early, adapt my approach, and recognize opportunities for improvement.\n\nAs a Technical Leader, I guide cross-functional teams from project inception to deployment, keeping technical execution aligned with project goals. I bring structure to complex work, communicate priorities clearly, and support collaboration so that each team member understands how their contribution moves the project forward.\n\nI am committed to continuous learning and thoughtful innovation. My goal is to combine technical expertise, strategic thinking, and people-focused leadership to build scalable, well structured solutions that deliver lasting value for users and businesses.",
       focus: "Focus",
       focusValue:
-        "Fullstack Development, Prompt Engineering, AI Engineering",
+        "Fullstack Development, Motion Design, Prompt Engineering",
       working: "How I work",
       workingValue:
-        "Connecting product thinking, reliable software, and practical AI behavior.",
+        "Testing assumptions and refining both the software and the story.",
       location: "Location",
       cv: "Download CV",
       cvPending: "Download CV pending",
@@ -93,17 +101,12 @@ const copy = {
           ],
         },
         {
-          id: "ai",
-          title: "AI",
-          description:
-            "Applied intelligence focused on useful product behavior.",
+          id: "motion",
+          title: "Motion Design",
+          description: "Typography and visual storytelling for short-form video.",
           technologies: [
-            { name: "Python", slug: "python", use: "Modeling and automation" },
-            {
-              name: "TensorFlow",
-              slug: "tensorflow",
-              use: "Machine learning workflows",
-            },
+            { name: "Motion Graphics", slug: "", use: "Animated type" },
+            { name: "Brand Films", slug: "", use: "Product-focused video" },
           ],
         },
         {
@@ -139,7 +142,12 @@ const copy = {
     },
     projects: {
       title: "Projects built end to end.",
-      body: "Marketplaces, intelligent document pipelines, and practical digital products, shipped from interface to data to deployment.",
+      body: "Selected work across web development, native iOS, applied AI, and motion design.",
+      film: {
+        play: "Play video",
+        unavailable: "Video couldn’t load.",
+        download: "Open MP4 directly",
+      },
       labels: {
         problem: "Problem",
         solution: "Solution",
@@ -149,6 +157,18 @@ const copy = {
         video: "iOS Walkthrough",
       },
       items: [
+        {
+          title: "DR67COFFE: Gayo Coffee Promo",
+          domain: "Motion Design",
+          problem: "Introduce two Gayo coffee varieties, show the available sizes, and explain how to order in one vertical video.",
+          solution: "The film moves from coffee and packaging shots to a breakdown of Arabica and Robusta, then closes with WhatsApp ordering information.",
+          contribution: "Designed the motion graphics, product compositions, and animated typography.",
+          stack: ["Motion Graphics", "Kinetic Typography", "Vertical Video"],
+          film: dr67coffeFilm,
+          featured: true,
+          demo: "",
+          source: "",
+        },
         {
           title: "Bantuin - Website Specification Platform",
           domain: "Web Development",
@@ -328,9 +348,9 @@ const copy = {
   },
   id: {
     meta: {
-      title: "M Rakan Naufal | Fullstack Developer, AI Engineer & Prompt Engineer",
+      title: "M Rakan Naufal | Fullstack Developer, Motion Designer & Prompt Engineer",
       description:
-        "Portofolio M Rakan Naufal, Fullstack Developer, AI Engineer, dan Prompt Engineer.",
+        "Portofolio M Rakan Naufal, Fullstack Developer, Motion Designer, dan Prompt Engineer.",
     },
     nav: {
       about: "Tentang",
@@ -350,23 +370,23 @@ const copy = {
       dark: "Gelap",
     },
     hero: {
-      headline: ["Membangun produk fullstack,", "sistem AI, dan prompt yang lebih baik."],
+      headline: ["Membangun produk digital,", "merancang visual bergerak."],
       summary:
-        "Saya menggabungkan engineering fullstack, sistem AI, dan prompt engineering untuk mengubah masalah kompleks menjadi produk digital yang berguna.",
+        "Saya berkarya di bidang fullstack development, motion design, dan prompt engineering.",
       projects: "Lihat Proyek",
       contact: "Hubungi Saya",
     },
     about: {
       rail: "Tentang",
-      title: "Sistem fullstack dan produk cerdas, dibangun dengan tujuan.",
-      lead: "Saya adalah Fullstack Developer, AI Engineer, dan Prompt Engineer yang berfokus membangun produk digital modern serta mengintegrasikan kecerdasan buatan ke dalam solusi praktis. Saya menghubungkan desain kreatif, logika sistem yang kompleks, dan AI generatif untuk menyelesaikan masalah nyata serta menciptakan pengalaman pengguna yang bermakna.",
+      title: "Pengembangan fullstack dan desain gerak.",
+      lead: "Saya adalah Fullstack Developer, Motion Designer, dan Prompt Engineer. Saya membangun produk digital dan merancang visual bergerak untuk menyampaikan ide dengan jelas. Saya memanfaatkan AI generatif jika membantu prosesnya.",
       body: "Pendekatan saya didorong oleh rasa ingin tahu dan pemikiran berbasis hipotesis. Saat mengembangkan produk atau fitur, saya mempertanyakan asumsi, merumuskan hipotesis, dan memvalidasinya melalui eksperimen, umpan balik, serta hasil di dunia nyata. Hal ini membantu saya mengambil keputusan yang tepat dan membangun solusi dengan tujuan yang jelas.\n\nSaya peka terhadap lingkungan di sekitar saya, mulai dari kebutuhan pengguna dan dinamika tim hingga perubahan prioritas bisnis. Kepekaan ini membantu saya mengenali tantangan sejak dini, menyesuaikan pendekatan, dan menemukan peluang perbaikan.\n\nSebagai Technical Leader, saya memandu tim lintas fungsi dari awal proyek hingga deployment, menjaga pelaksanaan teknis tetap selaras dengan tujuan proyek. Saya memberi struktur pada pekerjaan yang kompleks, mengomunikasikan prioritas dengan jelas, dan mendukung kolaborasi agar setiap anggota tim memahami bagaimana kontribusinya mendorong kemajuan proyek.\n\nSaya berkomitmen pada pembelajaran berkelanjutan dan inovasi yang matang. Tujuan saya adalah menggabungkan keahlian teknis, pemikiran strategis, dan kepemimpinan yang berfokus pada manusia untuk membangun solusi yang scalable dan terstruktur dengan baik, serta memberikan nilai jangka panjang bagi pengguna dan bisnis.",
       focus: "Fokus",
       focusValue:
-        "Fullstack Development, Prompt Engineering, AI Engineering",
+        "Fullstack Development, Motion Design, Prompt Engineering",
       working: "Cara kerja",
       workingValue:
-        "Menghubungkan pemikiran produk, perangkat lunak yang andal, dan perilaku AI yang praktis.",
+        "Menguji asumsi, lalu menyempurnakan perangkat lunak dan cara menyampaikan ceritanya.",
       location: "Lokasi",
       cv: "Unduh CV",
       cvPending: "Unduh CV belum tersedia",
@@ -411,17 +431,12 @@ const copy = {
           ],
         },
         {
-          id: "ai",
-          title: "AI",
-          description:
-            "Kecerdasan terapan yang fokus pada perilaku produk berguna.",
+          id: "motion",
+          title: "Motion Design",
+          description: "Tipografi dan cerita visual untuk video pendek.",
           technologies: [
-            { name: "Python", slug: "python", use: "Pemodelan dan automasi" },
-            {
-              name: "TensorFlow",
-              slug: "tensorflow",
-              use: "Alur kerja machine learning",
-            },
+            { name: "Motion Graphics", slug: "", use: "Tipografi bergerak" },
+            { name: "Brand Films", slug: "", use: "Video yang menonjolkan produk" },
           ],
         },
         {
@@ -458,7 +473,12 @@ const copy = {
     },
     projects: {
       title: "Proyek yang dibangun dari hulu ke hilir.",
-      body: "Marketplace, pipeline dokumen cerdas, dan produk digital praktis yang dibangun dari antarmuka sampai data dan deployment.",
+      body: "Karya pilihan di bidang pengembangan web, iOS native, AI terapan, dan motion design.",
+      film: {
+        play: "Putar video",
+        unavailable: "Video tidak dapat dimuat.",
+        download: "Buka MP4 langsung",
+      },
       labels: {
         problem: "Masalah",
         solution: "Solusi",
@@ -468,6 +488,18 @@ const copy = {
         video: "Video Demo iOS",
       },
       items: [
+        {
+          title: "DR67COFFE: Promo Kopi Gayo",
+          domain: "Motion Design",
+          problem: "Memperkenalkan dua varian kopi Gayo, pilihan ukuran, dan cara pesan dalam satu video vertikal.",
+          solution: "Video dibuka dengan visual kopi dan kemasan, dilanjutkan dengan rincian Arabika dan Robusta, lalu ditutup dengan informasi pemesanan via WhatsApp.",
+          contribution: "Merancang motion graphics, komposisi produk, dan animasi tipografi.",
+          stack: ["Motion Graphics", "Tipografi Bergerak", "Video Vertikal"],
+          film: dr67coffeFilm,
+          featured: true,
+          demo: "",
+          source: "",
+        },
         {
           title: "Bantuin - Platform Penyusun Spesifikasi Website",
           domain: "Web Development",
@@ -652,7 +684,8 @@ const theme = ref<Theme>("light");
 const language = ref<Language>("en");
 const t = computed(() => copy[language.value]);
 const sortedProjects = computed(() => {
-  const priority = (project: { demo: string }) => {
+  const priority = (project: { demo: string; film?: typeof dr67coffeFilm }) => {
+    if (project.film) return -1;
     if (project.demo === "https://www.khaybrownies.my.id/") return 0;
     if (project.demo === "https://www.zaustory.my.id/") return 1;
     return project.demo ? 2 : 3;
@@ -1068,11 +1101,7 @@ watch(language, (nextLanguage) => {
                 class="technology-node"
               >
                 <img
-                  v-if="
-                    technology.name !== 'Hermes Agent' &&
-                    technology.name !== '9Router' &&
-                    technology.name !== 'OpenAI'
-                  "
+                  v-if="technology.slug && technology.name !== 'OpenAI'"
                   :src="`https://cdn.simpleicons.org/${technology.slug}/FFFFFF`"
                   :alt="technology.name"
                   width="26"
@@ -1089,7 +1118,7 @@ watch(language, (nextLanguage) => {
                     ? "9R"
                     : technology.name === "OpenAI"
                       ? "AI"
-                      : "HA"
+                      : technology.name.split(" ").map((word) => word[0]).join("")
                 }}</span>
                 <span>
                   <strong>{{ technology.name }}</strong>
@@ -1124,8 +1153,14 @@ watch(language, (nextLanguage) => {
             :reduced="prefersReducedMotion"
           >
             <article>
+              <ProjectFilm
+                v-if="'film' in project"
+                :film="project.film"
+                :title="project.title"
+                :labels="t.projects.film"
+              />
               <div
-                v-if="'screenshots' in project"
+                v-else-if="'screenshots' in project"
                 class="project-visual project-screenshot-grid"
               >
                 <figure v-for="screenshot in project.screenshots" :key="screenshot.src">
