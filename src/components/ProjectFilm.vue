@@ -71,7 +71,7 @@ async function playFilm() {
   position: relative;
   display: grid;
   place-items: center;
-  height: clamp(17rem, 32vw, 24rem);
+  height: var(--film-stage-height, clamp(17rem, 32vw, 24rem));
   background: #2b1914;
 }
 

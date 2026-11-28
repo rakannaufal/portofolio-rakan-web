@@ -26,7 +26,8 @@ const copy = {
       about: "About",
       contributions: "Contributions",
       stack: "Stack",
-      projects: "Projects",
+      projects: "Web & Mobile",
+      motion: "Motion Design",
       contact: "Contact",
       menu: "Menu",
       close: "Close menu",
@@ -43,7 +44,8 @@ const copy = {
       headline: ["Building digital products,", "designing in motion."],
       summary:
         "I work across fullstack development, motion design, and prompt engineering.",
-      projects: "View Projects",
+      projects: "Web & Mobile",
+      motion: "Motion Design",
       contact: "Contact Me",
     },
     about: {
@@ -140,14 +142,30 @@ const copy = {
         },
       ],
     },
-    projects: {
-      title: "Projects built end to end.",
-      body: "Selected work across web development, native iOS, applied AI, and motion design.",
+    motion: {
+      title: "Motion Design",
+      body: "Short brand films and product stories told through motion.",
+      role: "My role",
+      techniques: "Techniques",
       film: {
         play: "Play video",
         unavailable: "Video couldn’t load.",
         download: "Open MP4 directly",
       },
+      items: [
+        {
+          brand: "DR67COFFE",
+          title: "Gayo Coffee Promo",
+          summary: "A vertical promo for DR67COFFE. The film introduces Gayo Arabica and Robusta, shows the available pack sizes, and closes with WhatsApp ordering information.",
+          contribution: "Designed the motion graphics, product compositions, and animated typography.",
+          techniques: ["Motion Graphics", "Kinetic Typography", "Vertical Video"],
+          film: dr67coffeFilm,
+        },
+      ],
+    },
+    projects: {
+      title: "Web & Mobile",
+      body: "Selected websites, native apps, and applied AI and IoT projects.",
       labels: {
         problem: "Problem",
         solution: "Solution",
@@ -158,18 +176,6 @@ const copy = {
       },
       items: [
         {
-          title: "DR67COFFE: Gayo Coffee Promo",
-          domain: "Motion Design",
-          problem: "Introduce two Gayo coffee varieties, show the available sizes, and explain how to order in one vertical video.",
-          solution: "The film moves from coffee and packaging shots to a breakdown of Arabica and Robusta, then closes with WhatsApp ordering information.",
-          contribution: "Designed the motion graphics, product compositions, and animated typography.",
-          stack: ["Motion Graphics", "Kinetic Typography", "Vertical Video"],
-          film: dr67coffeFilm,
-          featured: true,
-          demo: "",
-          source: "",
-        },
-        {
           title: "Bantuin - Website Specification Platform",
           domain: "Web Development",
           problem:
@@ -179,6 +185,8 @@ const copy = {
           stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma"],
           contribution: "Developed the flow from brief creation to document export, including the workspace, editor, template catalog, authentication, and generation processing.",
           image: "/project/bantuin.png",
+          imageWidth: 2880,
+          imageHeight: 1552,
           imageAlt: "Bantuin homepage for turning website ideas into development plans",
           featured: false,
           demo: "https://bantuin.ai.id/",
@@ -195,6 +203,8 @@ const copy = {
           contribution:
             "Built the responsive portfolio, album browsing, photo viewer, and contact flow.",
           image: "/project/zaustory.jpg",
+          imageWidth: 1800,
+          imageHeight: 968,
           imageAlt: "Zaustory photography website with sports photography and a photographer portrait",
           featured: false,
           demo: "https://www.zaustory.my.id/",
@@ -263,6 +273,8 @@ const copy = {
           contribution:
             "Built the bowl builder, cart, and checkout flow, plus Supabase authentication and order data and Midtrans payment functions.",
           image: "/project/seblakku.png",
+          imageWidth: 2880,
+          imageHeight: 1554,
           imageAlt: "SeblakKU custom seblak builder with a 3D bowl and topping options",
           featured: false,
           demo: "",
@@ -279,6 +291,8 @@ const copy = {
           contribution:
             "Built the frontend architecture: multi-role routing, Pinia stores, Supabase integration, and the payment and analytics dashboards.",
           image: "/project/mariles-home.png",
+          imageWidth: 2880,
+          imageHeight: 1560,
           imageAlt: "Mariles online tutoring marketplace interface",
           featured: true,
           demo: "",
@@ -295,6 +309,8 @@ const copy = {
           contribution:
             "Wrote the ESP32 firmware with power-saving modes and the WebSocket protocol that drives the live dashboard.",
           image: "/project/iot.png",
+          imageWidth: 1600,
+          imageHeight: 866,
           imageAlt: "Jemuran Otomatis smart clothesline dashboard",
           featured: false,
           demo: "",
@@ -311,6 +327,8 @@ const copy = {
           contribution:
             "Designed the interface and built the component structure, routing, and content.",
           image: "/project/khay.jpg",
+          imageWidth: 1600,
+          imageHeight: 869,
           imageAlt: "Khay Brownies product website",
           featured: false,
           demo: "https://www.khaybrownies.my.id/",
@@ -327,6 +345,8 @@ const copy = {
           contribution:
             "Led the NLP research and pipeline: IndoBERT-CRF training, the weighted ensemble, and the real-time Vue 3 dashboard.",
           image: "/project/arsip.png",
+          imageWidth: 1600,
+          imageHeight: 865,
           imageAlt: "Indonesian invitation document extraction dashboard",
           featured: true,
           demo: "",
@@ -356,7 +376,8 @@ const copy = {
       about: "Tentang",
       contributions: "Kontribusi",
       stack: "Teknologi",
-      projects: "Proyek",
+      projects: "Web & Mobile",
+      motion: "Motion Design",
       contact: "Kontak",
       menu: "Menu",
       close: "Tutup menu",
@@ -373,7 +394,8 @@ const copy = {
       headline: ["Membangun produk digital,", "merancang visual bergerak."],
       summary:
         "Saya berkarya di bidang fullstack development, motion design, dan prompt engineering.",
-      projects: "Lihat Proyek",
+      projects: "Web & Mobile",
+      motion: "Motion Design",
       contact: "Hubungi Saya",
     },
     about: {
@@ -471,14 +493,30 @@ const copy = {
         },
       ],
     },
-    projects: {
-      title: "Proyek yang dibangun dari hulu ke hilir.",
-      body: "Karya pilihan di bidang pengembangan web, iOS native, AI terapan, dan motion design.",
+    motion: {
+      title: "Motion Design",
+      body: "Video pendek untuk memperkenalkan merek dan produk.",
+      role: "Peran saya",
+      techniques: "Teknik",
       film: {
         play: "Putar video",
         unavailable: "Video tidak dapat dimuat.",
         download: "Buka MP4 langsung",
       },
+      items: [
+        {
+          brand: "DR67COFFE",
+          title: "Promo Kopi Gayo",
+          summary: "Video promo vertikal untuk DR67COFFE. Video ini memperkenalkan Arabika dan Robusta Gayo, menampilkan pilihan ukuran kemasan, lalu menutup dengan informasi pemesanan via WhatsApp.",
+          contribution: "Merancang motion graphics, komposisi produk, dan animasi tipografi.",
+          techniques: ["Motion Graphics", "Tipografi Bergerak", "Video Vertikal"],
+          film: dr67coffeFilm,
+        },
+      ],
+    },
+    projects: {
+      title: "Web & Mobile",
+      body: "Pilihan proyek website, aplikasi native, serta proyek AI dan IoT terapan.",
       labels: {
         problem: "Masalah",
         solution: "Solusi",
@@ -489,18 +527,6 @@ const copy = {
       },
       items: [
         {
-          title: "DR67COFFE: Promo Kopi Gayo",
-          domain: "Motion Design",
-          problem: "Memperkenalkan dua varian kopi Gayo, pilihan ukuran, dan cara pesan dalam satu video vertikal.",
-          solution: "Video dibuka dengan visual kopi dan kemasan, dilanjutkan dengan rincian Arabika dan Robusta, lalu ditutup dengan informasi pemesanan via WhatsApp.",
-          contribution: "Merancang motion graphics, komposisi produk, dan animasi tipografi.",
-          stack: ["Motion Graphics", "Tipografi Bergerak", "Video Vertikal"],
-          film: dr67coffeFilm,
-          featured: true,
-          demo: "",
-          source: "",
-        },
-        {
           title: "Bantuin - Platform Penyusun Spesifikasi Website",
           domain: "Web Development",
           problem:
@@ -510,6 +536,8 @@ const copy = {
           stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "PostgreSQL", "Prisma"],
           contribution: "Mengembangkan alur dari penyusunan brief hingga ekspor dokumen, termasuk workspace, editor, katalog template, autentikasi, dan pemrosesan generasi.",
           image: "/project/bantuin.png",
+          imageWidth: 2880,
+          imageHeight: 1552,
           imageAlt: "Halaman utama Bantuin untuk mengubah ide website menjadi rencana pengembangan",
           featured: false,
           demo: "https://bantuin.ai.id/",
@@ -526,6 +554,8 @@ const copy = {
           contribution:
             "Membangun portofolio responsif, penelusuran album, penampil foto, dan alur kontak.",
           image: "/project/zaustory.jpg",
+          imageWidth: 1800,
+          imageHeight: 968,
           imageAlt: "Situs fotografi Zaustory dengan foto olahraga dan potret fotografer",
           featured: false,
           demo: "https://www.zaustory.my.id/",
@@ -594,6 +624,8 @@ const copy = {
           contribution:
             "Membangun peracik seblak, keranjang, dan alur checkout, serta autentikasi dan data pesanan Supabase dan fungsi pembayaran Midtrans.",
           image: "/project/seblakku.png",
+          imageWidth: 2880,
+          imageHeight: 1554,
           imageAlt: "Peracik SeblakKU dengan mangkok 3D dan pilihan topping",
           featured: false,
           demo: "",
@@ -610,6 +642,8 @@ const copy = {
           contribution:
             "Membangun arsitektur frontend: routing multi-peran, store Pinia, integrasi Supabase, serta dashboard pembayaran dan analitik.",
           image: "/project/mariles-home.png",
+          imageWidth: 2880,
+          imageHeight: 1560,
           imageAlt: "Antarmuka marketplace les online Mariles",
           featured: true,
           demo: "",
@@ -626,6 +660,8 @@ const copy = {
           contribution:
             "Menulis firmware ESP32 dengan mode hemat daya serta protokol WebSocket yang menjalankan dashboard langsung.",
           image: "/project/iot.png",
+          imageWidth: 1600,
+          imageHeight: 866,
           imageAlt: "Dashboard jemuran otomatis berbasis ESP32",
           featured: false,
           demo: "",
@@ -642,6 +678,8 @@ const copy = {
           contribution:
             "Merancang antarmuka dan membangun struktur komponen, routing, serta konten.",
           image: "/project/khay.jpg",
+          imageWidth: 1600,
+          imageHeight: 869,
           imageAlt: "Situs produk Khay Brownies",
           featured: false,
           demo: "https://www.khaybrownies.my.id/",
@@ -658,6 +696,8 @@ const copy = {
           contribution:
             "Memimpin riset dan pipeline NLP: pelatihan IndoBERT-CRF, ensemble berbobot, serta dashboard Vue 3 real-time.",
           image: "/project/arsip.png",
+          imageWidth: 1600,
+          imageHeight: 865,
           imageAlt: "Dashboard ekstraksi dokumen surat undangan Indonesia",
           featured: true,
           demo: "",
@@ -684,8 +724,7 @@ const theme = ref<Theme>("light");
 const language = ref<Language>("en");
 const t = computed(() => copy[language.value]);
 const sortedProjects = computed(() => {
-  const priority = (project: { demo: string; film?: typeof dr67coffeFilm }) => {
-    if (project.film) return -1;
+  const priority = (project: { demo: string }) => {
     if (project.demo === "https://www.khaybrownies.my.id/") return 0;
     if (project.demo === "https://www.zaustory.my.id/") return 1;
     return project.demo ? 2 : 3;
@@ -821,6 +860,7 @@ watch(language, (nextLanguage) => {
         }}</a>
         <a href="#stack" @click="closeMobileMenu">{{ t.nav.stack }}</a>
         <a href="#projects" @click="closeMobileMenu">{{ t.nav.projects }}</a>
+        <a href="#motion" @click="closeMobileMenu">{{ t.nav.motion }}</a>
         <a href="#contact" @click="closeMobileMenu">{{ t.nav.contact }}</a>
 
         <!-- Close Button (Mobile Only) -->
@@ -985,6 +1025,10 @@ watch(language, (nextLanguage) => {
           <div class="hero-side-actions">
             <a href="#projects">
               <span>{{ t.hero.projects }}</span>
+              <span class="cta-arrow" aria-hidden="true">↘︎</span>
+            </a>
+            <a href="#motion">
+              <span>{{ t.hero.motion }}</span>
               <span class="cta-arrow" aria-hidden="true">↘︎</span>
             </a>
             <a href="#contact">
@@ -1153,14 +1197,8 @@ watch(language, (nextLanguage) => {
             :reduced="prefersReducedMotion"
           >
             <article>
-              <ProjectFilm
-                v-if="'film' in project"
-                :film="project.film"
-                :title="project.title"
-                :labels="t.projects.film"
-              />
               <div
-                v-else-if="'screenshots' in project"
+                v-if="'screenshots' in project"
                 class="project-visual project-screenshot-grid"
               >
                 <figure v-for="screenshot in project.screenshots" :key="screenshot.src">
@@ -1210,6 +1248,8 @@ watch(language, (nextLanguage) => {
                 <img
                   :src="project.image"
                   :alt="project.imageAlt"
+                  :width="project.imageWidth"
+                  :height="project.imageHeight"
                   loading="lazy"
                   decoding="async"
                 />
@@ -1266,6 +1306,53 @@ watch(language, (nextLanguage) => {
         </div>
       </section>
 
+
+      <section
+        id="motion"
+        class="motion-section section-shell"
+        aria-labelledby="motion-title"
+      >
+        <Reveal class="section-heading" :reduced="prefersReducedMotion">
+          <h2 id="motion-title">{{ t.motion.title }}</h2>
+          <p>{{ t.motion.body }}</p>
+        </Reveal>
+
+        <Reveal
+          v-for="project in t.motion.items"
+          :key="project.film.src"
+          class="motion-entry"
+          :reduced="prefersReducedMotion"
+        >
+          <article class="motion-project">
+            <div class="motion-media">
+              <ProjectFilm
+                :film="project.film"
+                :title="`${project.brand}: ${project.title}`"
+                :labels="t.motion.film"
+              />
+            </div>
+            <div class="motion-copy">
+              <p class="project-domain">{{ project.brand }}</p>
+              <h3>{{ project.title }}</h3>
+              <p class="motion-summary">{{ project.summary }}</p>
+              <dl class="project-details motion-details">
+                <div>
+                  <dt>{{ t.motion.role }}</dt>
+                  <dd>{{ project.contribution }}</dd>
+                </div>
+                <div>
+                  <dt>{{ t.motion.techniques }}</dt>
+                  <dd>
+                    <ul class="project-stack motion-techniques">
+                      <li v-for="technique in project.techniques" :key="technique">{{ technique }}</li>
+                    </ul>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+        </Reveal>
+      </section>
 
       <section
         v-if="experiences.length"

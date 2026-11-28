@@ -2480,7 +2480,7 @@ body::before {
   color: var(--text-strong);
 }
 
-.hero-side-actions a:last-child:hover {
+.hero-side-actions a:not(:first-child):hover {
   background: var(--text-strong);
   color: var(--bg);
 }
@@ -3193,6 +3193,72 @@ body::before {
   .project-featured .project-visual,
   .project-entry:not(.project-featured) .project-visual {
     margin-bottom: 0;
+  }
+}
+
+.motion-section {
+  margin-top: clamp(4rem, 8vw, 8rem);
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+  border-top: 1px solid var(--line);
+}
+
+.motion-entry {
+  margin-top: clamp(1.5rem, 4vw, 3rem);
+}
+
+.motion-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+}
+
+.motion-media {
+  --film-stage-height: clamp(20rem, 68vw, 25rem);
+  min-width: 0;
+  background: var(--surface-muted);
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
+  overflow: hidden;
+}
+
+.motion-copy {
+  align-self: center;
+  padding: clamp(1.25rem, 3vw, 2.5rem) clamp(1.25rem, 5vw, 4rem);
+}
+
+.motion-copy h3 {
+  margin-top: 0.4rem;
+  color: var(--text-strong);
+  font-size: clamp(1.75rem, 4vw, 3.25rem);
+  font-weight: 710;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.motion-summary {
+  max-width: 37rem;
+  margin-top: 1rem;
+  color: var(--muted-strong);
+  line-height: 1.65;
+}
+
+.motion-details {
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.motion-techniques {
+  margin-top: 0.35rem;
+}
+
+@media (min-width: 768px) {
+  .motion-project {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .motion-media {
+    border-radius: var(--radius-card) 0 0 var(--radius-card);
   }
 }
 
