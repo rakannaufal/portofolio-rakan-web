@@ -1,0 +1,84 @@
+.name-intro {
+  --intro-accent: var(--accent-deep, #087933);
+  --intro-ink: var(--text-strong, #151515);
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--bg, #fff);
+  color: var(--intro-ink);
+}
+
+html[data-theme="dark"] .name-intro {
+  --intro-accent: var(--accent-deep, #78e391);
+  --intro-ink: var(--text-strong, #f5f5f0);
+  background: var(--bg, #111);
+}
+
+.intro-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.22em;
+  font-size: min(14.4vw, 34svh, 12.5rem);
+  isolation: isolate;
+}
+
+.intro-name {
+  --intro-position: 100%;
+  position: relative;
+  margin: 0;
+  transform: scaleX(.97);
+}
+
+.is-playing .intro-name {
+  background: linear-gradient(90deg, var(--intro-ink) var(--intro-position), color-mix(in srgb, var(--intro-ink) 44%, transparent) var(--intro-position));
+  background-clip: text;
+  color: transparent;
+}
+
+.intro-cursor {
+  position: absolute;
+  inset-block: 0 0.01em;
+  inset-inline-start: var(--intro-position);
+  width: max(2px, 0.034em);
+  background: var(--intro-accent);
+  transform-origin: center bottom;
+}
+
+.intro-bracket {
+  flex: none;
+  width: 0.18em;
+  height: 1.04em;
+  border: max(2px, 0.013em) solid var(--intro-accent);
+}
+
+.intro-bracket-start { border-inline-end: 0; }
+.intro-bracket-end { border-inline-start: 0; }
+
+.intro-rail {
+  position: absolute;
+  inset-inline: 0;
+  border-block: 1px solid color-mix(in srgb, var(--intro-accent) 45%, transparent);
+  height: 26svh;
+  background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--intro-accent) 24%, transparent) 0 1px, transparent 1px clamp(1.15rem, 4vw, 4rem)) repeat-x bottom / auto 0.42rem;
+  opacity: 0.67;
+}
+
+.intro-rail-top {
+  bottom: calc(50% + min(9vw, 22svh, 7rem));
+  transform-origin: left center;
+}
+
+.intro-rail-bottom {
+  top: calc(50% + min(9vw, 22svh, 7rem));
+  transform-origin: right center;
+  background-position: top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .name-intro { display: none; }
+}

@@ -1,0 +1,25 @@
+.portfolio-edit {
+  --ed-paper: var(--bg);
+  --ed-ink: var(--text-strong);
+  --ed-muted: var(--muted-strong);
+  --ed-rule: var(--line);
+  --ed-surface: var(--surface-raised);
+  --ed-accent: var(--accent-deep);
+  background: var(--ed-paper);
+  color: var(--ed-ink);
+}
+
+.portfolio-edit .folio-inner {
+  width: var(--content);
+  margin-inline: auto;
+}
+
+.portfolio-edit :focus-visible {
+  outline: 3px solid var(--ed-accent);
+  outline-offset: 3px;
+}
+
+.portfolio-edit ::selection {
+  color: var(--ed-paper);
+  background: var(--ed-ink);
+}

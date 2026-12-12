@@ -1,19 +1,25 @@
 <script setup lang="ts">
-import { nextTick, ref } from "vue";
+import { nextTick, ref, watch } from "vue";
 
 const props = defineProps<{
   film: { src: string; poster: string; duration: string; captions: string };
   title: string;
   labels: { play: string; unavailable: string; download: string };
+  visible: boolean;
 }>();
 
 const isActive = ref(false);
 const hasError = ref(false);
 const player = ref<HTMLVideoElement | null>(null);
 
+watch(() => props.visible, visible => {
+  if (!visible) player.value?.pause();
+});
+
 async function playFilm() {
   isActive.value = true;
   await nextTick();
+  if (!props.visible) return;
   player.value?.focus({ preventScroll: true });
   try {
     await player.value?.play();
@@ -72,6 +78,7 @@ async function playFilm() {
   display: grid;
   place-items: center;
   height: var(--film-stage-height, clamp(17rem, 32vw, 24rem));
+  aspect-ratio: var(--film-stage-ratio, auto);
   background: #2b1914;
 }
 
@@ -113,6 +120,7 @@ async function playFilm() {
 
 .film-play,
 .film-duration {
+  pointer-events: none;
   position: absolute;
   border: 1px solid rgb(255 255 255 / 0.24);
   border-radius: var(--radius-pill);

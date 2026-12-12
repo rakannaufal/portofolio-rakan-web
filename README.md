@@ -1,28 +1,18 @@
-# portofolio-rakan-web
+# M Rakan Naufal
 
-Portfolio built with Vue 3, TypeScript, and Vite.
+Portofolio saya berisi website, aplikasi, dan karya motion design. Saya mengembangkan produk digital dan menggunakan AI untuk membantu eksplorasi ide dan proses kreatif.
 
-## Development
+[Buka portofolio](https://mrakannaufal.my.id/)
 
-```sh
-npm ci
-npm run dev
-```
+## Proyek pilihan
 
-`npm run lint` checks TypeScript and Vue types. `npm run build` checks types and creates the production build in `dist/`.
+- **Hauhaubetta** · Situs breeder cupang Pekanbaru dengan galeri halfmoon dan arsip kontes.
+- **Bantuin** · Membantu pemilik ide menyusun rencana website yang siap dikembangkan.
+- **Danarapi** · Aplikasi web dan iPhone untuk mencatat transaksi dan mengatur anggaran pribadi.
+- **DR67COFFE** · Film pendek yang memperkenalkan kopi Gayo Arabika dan Robusta lewat motion graphics.
 
-## Analytics
+[Lihat semua proyek](https://mrakannaufal.my.id/#projects)
 
-Vercel Web Analytics is initialized in `src/main.ts` using `@vercel/analytics`. Enable Web Analytics in the Vercel project's Analytics tab, then deploy the updated site. Production visits appear in that dashboard; local development does not send analytics data. No environment variables are required.
+## Tentang saya
 
-## CV download
-
-The About section downloads `public/CV_M_Rakan_Naufal.pdf`. Replace this file to update the downloadable CV, keeping its filename unchanged.
-
-## Portfolio sections
-
-The homepage separates Web & Mobile (`/#projects`) from Motion Design (`/#motion`). The existing `/#projects` anchor still opens the technical project grid.
-
-## Motion project media
-
-The DR67COFFE project uses `public/project/dr67coffe.webp` as its poster and loads `public/project/dr67coffe.mp4` only on play. Keep the player source in H.264/AAC MP4 with fast-start enabled for browser compatibility.
+Profil singkat, cara kerja, dan CV tersedia di [Tentang](https://mrakannaufal.my.id/#about). Untuk kerja sama, hubungi saya lewat [halaman Kontak](https://mrakannaufal.my.id/#contact).

@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/fonts/bricolage-grotesque.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  font-display: swap;
+}
+
+:root {
+  --portfolio-type: "Bricolage Grotesque", "Helvetica Neue", sans-serif;
+  font-family: var(--portfolio-type);
+  font-optical-sizing: auto;
+}
+
+.rakan-wordmark {
+  font-family: var(--portfolio-type);
+  font-weight: 790;
+  font-stretch: 84%;
+  font-variation-settings: 'opsz' 96;
+  line-height: 1;
+  text-box: trim-both cap alphabetic;
+  letter-spacing: -0.04em;
+  word-spacing: 0.095em;
+  white-space: nowrap;
+}
