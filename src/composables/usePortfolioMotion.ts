@@ -7,7 +7,7 @@ const mediaBlocks = '.profile-image img, .about-portrait, .gallery-art, .gallery
 const activity = '.github-contributions-loading, .github-contributions-error, .github-months, .github-calendar-wrap, .github-legend'
 const content = [
   '.profile-summary, .profile-links > a',
-  '.about-lead, .about-profile-photo figcaption, .about-story h3, .about-story summary, .about-story details > p',
+  '.about-lead, .about-profile-photo figcaption, .about-work-link',
   '.section-heading > p',
   activity,
   '.tech-row-heading, .tech-item',

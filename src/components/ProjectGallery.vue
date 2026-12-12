@@ -49,11 +49,11 @@ const filters = [
   { id: "all", en: "All projects", idLabel: "Semua proyek" },
   { id: "commerce", en: "Commerce", idLabel: "Perdagangan", projects: ["seblakku", "mariles"] },
   { id: "web", en: "Web apps", idLabel: "Aplikasi web", projects: ["danarapi", "bantuin", "seblakku", "mariles", "jemuran", "undangan"] },
-  { id: "sites", en: "Websites", idLabel: "Situs web", projects: ["khay", "zaustory", "hauhaubetta"] },
+  { id: "sites", en: "Websites", idLabel: "Situs web", projects: ["khay", "zaustory", "hauhaubetta", "teza-caca"] },
   { id: "mobile", en: "iOS apps", idLabel: "Aplikasi iOS", projects: ["danarapi", "lunemira"] },
   { id: "ai", en: "Applied AI", idLabel: "AI terapan", projects: ["bantuin", "undangan"] },
   { id: "iot", en: "IoT", idLabel: "IoT", projects: ["jemuran"] },
-  { id: "motion", en: "Motion Design", idLabel: "Motion Design", projects: ["dr67coffe"] },
+  { id: "motion", en: "Motion Design", idLabel: "Motion Design", projects: ["dr67coffe", "khay-promo"] },
 ] as const;
 
 type Filter = typeof filters[number]["id"];
@@ -129,15 +129,22 @@ function selectScreen(index: number, event: MouseEvent) {
   animatePreview(event);
 }
 
+function onFilmPlay(event: Event) {
+  if (!(event.target instanceof HTMLVideoElement)) return;
+  gallery.value?.querySelectorAll<HTMLVideoElement>(".gallery-film video").forEach(video => {
+    if (video !== event.target && !video.paused) video.pause();
+  });
+}
+
 async function openLinkedProject() {
   const target = location.hash.slice(1);
   if (target === "project-archive") {
     selectedFilter.value = "all";
     return;
   }
-  const isMotionLink = target === "motion" || target === "project-dr67coffe";
-  const entry = document.getElementById(isMotionLink ? "project-dr67coffe" : target);
+  const entry = document.getElementById(target === "motion" ? "project-dr67coffe" : target);
   if (!entry?.classList.contains("gallery-card") || !gallery.value?.contains(entry)) return;
+  const isMotionLink = props.projects.some(project => project.id === entry.dataset.project && project.film);
   const wasHidden = entry.style.display === "none";
   if (isMotionLink) selectedFilter.value = "motion";
   else if (wasHidden) selectedFilter.value = "all";
@@ -163,7 +170,8 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <section id="projects" ref="gallery" class="portfolio-edit" aria-labelledby="projects-title" @toggle.capture="onDetailToggle">
+  <section id="projects" ref="gallery" class="portfolio-edit" aria-labelledby="projects-title"
+    @toggle.capture="onDetailToggle" @play.capture="onFilmPlay">
     <header class="gallery-heading folio-inner">
       <h2 id="projects-title">{{ title }}</h2>
       <div class="gallery-intro">
@@ -436,6 +444,8 @@ onUnmounted(() => {
 [data-project="mariles"] .gallery-art { --art-ground: #abcabf; }
 [data-project="jemuran"] .gallery-art { --art-ground: #a8bcd2; }
 [data-project="undangan"] .gallery-art { --art-ground: #aaaecd; }
+[data-project="teza-caca"] .gallery-art { --art-ground: #c8ba88; }
+[data-project="khay-promo"] .gallery-film { --film-stage-background: #dcc7ae; }
 
 .gallery-art img {
   display: block;
@@ -446,6 +456,15 @@ onUnmounted(() => {
 
 .gallery-website {
   width: 86%;
+}
+
+[data-project="teza-caca"] .gallery-website {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: auto;
+  height: 90%;
+  object-fit: contain;
 }
 
 [data-project="danarapi"] .gallery-website {

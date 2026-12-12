@@ -4,6 +4,7 @@ import GithubContributions from "./components/GithubContributions.vue";
 import TechStack from "./components/TechStack.vue";
 import ProjectGallery from "./components/ProjectGallery.vue";
 import PortfolioAbout from "./components/PortfolioAbout.vue";
+import WorkProcess from "./components/WorkProcess.vue";
 import ContactMarquee from "./components/ContactMarquee.vue";
 import PortfolioHero from "./components/PortfolioHero.vue";
 import { usePortfolioMotion } from "./composables/usePortfolioMotion";
@@ -16,6 +17,24 @@ const dr67coffeFilm = {
   poster: "/project/dr67coffe.webp",
   captions: "/project/dr67coffe-id.vtt",
   duration: "1:07",
+} as const;
+
+const khayPromoFilm = {
+  src: "/project/khay-promo.mp4",
+  poster: "/project/khay-promo-cover.webp",
+  captions: "/project/khay-promo-id.vtt",
+  duration: "0:47",
+} as const;
+
+const tezaInvitation = {
+  id: "teza-caca",
+  domain: "Web Development",
+  stack: ["Vue 3", "GSAP", "Tailwind CSS", "Supabase"],
+  image: "/project/teza-caca.webp",
+  imageWidth: 720,
+  imageHeight: 1213,
+  demo: "https://udangantezacaca.vercel.app/",
+  source: "https://github.com/rakannaufal/udangan_ts",
 } as const;
 
 const copy = {
@@ -93,7 +112,7 @@ const copy = {
         unavailable: "Video couldn’t load.",
         download: "Open MP4 directly",
       },
-      project: {
+      projects: [{
         id: "dr67coffe",
         title: "DR67COFFE — Gayo Coffee Promo",
         domain: "Motion Design",
@@ -103,7 +122,17 @@ const copy = {
         contribution: "Designed the motion graphics, product compositions, and animated typography.",
         stack: ["Motion Graphics", "Kinetic Typography", "Vertical Video"],
         film: dr67coffeFilm,
-      },
+      }, {
+        id: "khay-promo",
+        title: "Khay Brownies · Product Promo",
+        domain: "Motion Design",
+        demo: "",
+        source: "",
+        solution: "A 47-second vertical promo for Pekanbaru-based Khay Brownies, with product photography, animated typography, and Indonesian narration.",
+        contribution: "Created the vertical promo, including product compositions and animated typography.",
+        stack: ["Motion Graphics", "Kinetic Typography", "Vertical Video"],
+        film: khayPromoFilm,
+      }],
     },
     projects: {
       title: "Selected projects.",
@@ -117,6 +146,13 @@ const copy = {
         video: "iOS Walkthrough",
       },
       items: [
+        {
+          ...tezaInvitation,
+          title: "Teza & Caca · Wedding Invitation",
+          solution: "A mobile-friendly wedding invitation with an animated opening, ceremony details, venue information, and a guestbook.",
+          contribution: "Built the invitation interface, opening animation, and navigation between sections.",
+          imageAlt: "Teza and Caca wedding invitation with a green and gold curtain frame",
+        },
         {
           id: "hauhaubetta",
           title: "Hauhaubetta — Betta Fish Breeder Website",
@@ -398,7 +434,7 @@ const copy = {
         unavailable: "Video tidak dapat dimuat.",
         download: "Buka MP4 langsung",
       },
-      project: {
+      projects: [{
         id: "dr67coffe",
         title: "DR67COFFE — Promo Kopi Gayo",
         domain: "Motion Design",
@@ -408,7 +444,17 @@ const copy = {
         contribution: "Merancang motion graphics, komposisi produk, dan animasi tipografi.",
         stack: ["Motion Graphics", "Tipografi Bergerak", "Video Vertikal"],
         film: dr67coffeFilm,
-      },
+      }, {
+        id: "khay-promo",
+        title: "Khay Brownies · Video Promosi",
+        domain: "Motion Design",
+        demo: "",
+        source: "",
+        solution: "Video promo vertikal 47 detik untuk Khay Brownies dari Pekanbaru, dengan foto produk, tipografi bergerak, dan narasi bahasa Indonesia.",
+        contribution: "Membuat video promo vertikal, termasuk komposisi produk dan animasi tipografi.",
+        stack: ["Motion Graphics", "Tipografi Bergerak", "Video Vertikal"],
+        film: khayPromoFilm,
+      }],
     },
     projects: {
       title: "Proyek yang saya kerjakan.",
@@ -422,6 +468,13 @@ const copy = {
         video: "Video Demo iOS",
       },
       items: [
+        {
+          ...tezaInvitation,
+          title: "Teza & Caca · Undangan Pernikahan",
+          solution: "Undangan pernikahan ramah seluler dengan animasi pembuka, detail acara, lokasi, dan kolom ucapan.",
+          contribution: "Membangun antarmuka undangan, animasi pembuka, dan navigasi antarbagian.",
+          imageAlt: "Undangan pernikahan Teza dan Caca dengan bingkai tirai hijau dan emas",
+        },
         {
           id: "hauhaubetta",
           title: "Hauhaubetta — Situs Breeder Ikan Cupang",
@@ -643,7 +696,7 @@ const sortedProjects = computed(() => {
     return project.demo ? 2 : 3;
   };
 
-  return [...t.value.projects.items, t.value.motion.project].sort((a, b) => priority(a) - priority(b));
+  return [...t.value.projects.items, ...t.value.motion.projects].sort((a, b) => priority(a) - priority(b));
 });
 const isMobileMenuOpen = ref(false);
 
@@ -889,7 +942,9 @@ watch(language, (nextLanguage) => {
         :cv-url="hasCv ? contact.cv : undefined"
       />
 
-      <section id="contributions" class="contributions-section section-shell">
+      <WorkProcess :title="t.about.working" :topics="t.about.topics" :language="language" />
+
+      <section id="contributions" class="contributions-section section-shell" tabindex="-1">
         <div class="section-heading contributions-heading">
           <p class="eyebrow">{{ t.contributions.eyebrow }}</p>
           <h2 id="contributions-title">{{ t.contributions.title }}</h2>

@@ -79,7 +79,7 @@ async function playFilm() {
   place-items: center;
   height: var(--film-stage-height, clamp(17rem, 32vw, 24rem));
   aspect-ratio: var(--film-stage-ratio, auto);
-  background: #2b1914;
+  background: var(--film-stage-background, #2b1914);
 }
 
 .film-frame {
