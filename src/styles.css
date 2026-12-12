@@ -1885,15 +1885,15 @@ body::before {
 }
 
 .name-lockup img {
-  width: 68px;
+  width: 38px;
   height: auto;
-  aspect-ratio: 308 / 144;
+  aspect-ratio: 1;
   flex: none;
 }
 
 @media (max-width: 375px) {
   .name-lockup img {
-    width: 64px;
+    width: 36px;
   }
 }
 
