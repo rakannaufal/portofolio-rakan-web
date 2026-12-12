@@ -65,7 +65,6 @@ const copy = {
       headline: ["Building digital products,", "designing in motion."],
       summary:
         "I work across fullstack development, motion design, and prompt engineering.",
-      projects: "Selected projects",
       contact: "Contact Me",
     },
     about: {
@@ -413,7 +412,6 @@ const copy = {
       headline: ["Membangun produk digital,", "merancang visual bergerak."],
       summary:
         "Saya berkarya di bidang fullstack development, motion design, dan prompt engineering.",
-      projects: "Proyek pilihan",
       contact: "Hubungi Saya",
     },
     about: {
@@ -985,7 +983,12 @@ watch(language, (nextLanguage) => {
 
   <div ref="portfolio" class="site-shell" :data-language="language">
     <main id="main-content">
-      <PortfolioHero :copy="t.hero" :portrait-alt="t.about.profileAlt" />
+      <PortfolioHero
+        :copy="t.hero"
+        :portrait-alt="t.about.profileAlt"
+        :cv-label="t.about.cv"
+        :cv-url="hasCv ? contact.cv : undefined"
+      />
 
       <ContactMarquee :language="language" :contact-href="conversationHref" />
       <PortfolioAbout

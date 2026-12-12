@@ -3,10 +3,11 @@ defineProps<{
   copy: {
     headline: readonly string[]
     summary: string
-    projects: string
     contact: string
   }
   portraitAlt: string
+  cvLabel: string
+  cvUrl?: string
 }>()
 </script>
 
@@ -33,9 +34,11 @@ defineProps<{
     <div class="profile-story">
       <p class="profile-summary">{{ copy.summary }}</p>
       <div class="profile-links">
-        <a class="work-link" href="#projects">
-          {{ copy.projects }}
-          <span class="work-arrow" aria-hidden="true"></span>
+        <a v-if="cvUrl" class="cv-link" :href="cvUrl" download>
+          {{ cvLabel }}
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M8 2v8m-3-3 3 3 3-3M2.5 11v2.5h11V11" />
+          </svg>
         </a>
         <a class="contact-link" href="#contact">{{ copy.contact }}</a>
       </div>
@@ -141,7 +144,7 @@ defineProps<{
   min-height: 46px;
 }
 
-.work-link {
+.cv-link {
   justify-content: space-between;
   gap: 1.3rem;
   padding: 0.7rem 1.25rem;
@@ -150,18 +153,6 @@ defineProps<{
   color: var(--bg);
 }
 
-.work-arrow {
-  position: relative;
-  width: 0.9rem;
-  height: 0.65rem;
-  transition: transform 160ms ease-out;
-}
-
-.work-arrow::before,
-.work-arrow::after { position: absolute; content: ''; }
-.work-arrow::before { top: 50%; left: 0; width: 100%; border-top: 1.5px solid; }
-.work-arrow::after { width: 0.46rem; height: 0.46rem; right: 0; top: 50%; border: solid; border-width: 1.5px 1.5px 0 0; transform: translateY(-40%) rotate(45deg); }
-.work-link:hover .work-arrow { transform: translateX(3px); }
 .contact-link { color: var(--text-strong); text-decoration: underline; text-underline-offset: 0.32em; }
 .contact-link:hover { color: var(--accent-deep); }
 
@@ -170,6 +161,6 @@ defineProps<{
   .profile-headline { max-width: 24ch; }
   .profile-name svg { height: 78%; }
   .profile-summary { max-width: 32ch; }
-  .work-link { gap: 0.625rem; padding-inline: 1rem; }
+  .cv-link { gap: 0.625rem; padding-inline: 1rem; }
 }
 </style>
