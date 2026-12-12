@@ -115,6 +115,8 @@ const copy = {
       projects: [{
         id: "dr67coffe",
         title: "DR67COFFE — Gayo Coffee Promo",
+        mobileTitle: "DR67COFFE",
+        mobileCaption: "Coffee promo film",
         domain: "Motion Design",
         demo: "",
         source: "",
@@ -125,6 +127,8 @@ const copy = {
       }, {
         id: "khay-promo",
         title: "Khay Brownies · Product Promo",
+        mobileTitle: "Khay Brownies",
+        mobileCaption: "Product promo film",
         domain: "Motion Design",
         demo: "",
         source: "",
@@ -149,6 +153,8 @@ const copy = {
         {
           ...tezaInvitation,
           title: "Teza & Caca · Wedding Invitation",
+          mobileTitle: "Teza & Caca",
+          mobileCaption: "Wedding invitation",
           solution: "A mobile-friendly wedding invitation with an animated opening, ceremony details, venue information, and a guestbook.",
           contribution: "Built the invitation interface, opening animation, and navigation between sections.",
           imageAlt: "Teza and Caca wedding invitation with a green and gold curtain frame",
@@ -156,6 +162,8 @@ const copy = {
         {
           id: "hauhaubetta",
           title: "Hauhaubetta — Betta Fish Breeder Website",
+          mobileTitle: "Hauhaubetta",
+          mobileCaption: "Betta fish gallery",
           domain: "Web Development",
           solution:
             "A website for a Pekanbaru betta breeder with an interactive halfmoon gallery, contest archives, and WhatsApp inquiries.",
@@ -172,6 +180,8 @@ const copy = {
         {
           id: "bantuin",
           title: "Bantuin - Website Specification Platform",
+          mobileTitle: "Bantuin",
+          mobileCaption: "Website planning",
           domain: "Web Development",
           problem:
             "Business owners often struggle to turn a brief into a clear, structured website plan ready for development.",
@@ -189,6 +199,8 @@ const copy = {
         {
           id: "zaustory",
           title: "Zaustory - Sports & Event Photography",
+          mobileTitle: "Zaustory",
+          mobileCaption: "Sports photography",
           domain: "Web Development",
           problem:
             "A sports and event photographer needed a dedicated website to showcase photo albums and help visitors get in touch.",
@@ -207,6 +219,8 @@ const copy = {
         {
           id: "lunemira",
           title: "Lunemira - Cycle & Mood Companion",
+          mobileTitle: "Lunemira",
+          mobileCaption: "Cycle and mood app",
           domain: "iOS Development",
           problem:
             "Cycle records, daily feelings, and self-care information are often scattered across separate tools.",
@@ -239,6 +253,8 @@ const copy = {
         {
           id: "danarapi",
           title: "Danarapi — Personal Finance, Web & iOS",
+          mobileTitle: "Danarapi",
+          mobileCaption: "Personal finance",
           domain: "Fullstack & iOS Development",
           problem:
             "Tracking spending, budgets, and savings across separate tools makes personal finances difficult to manage.",
@@ -259,6 +275,8 @@ const copy = {
         {
           id: "seblakku",
           title: "SeblakKU — Custom Seblak Ordering",
+          mobileTitle: "SeblakKU",
+          mobileCaption: "Seblak ordering",
           domain: "Web Development",
           problem:
             "Custom seblak orders involve many choices, making it hard to preview the bowl and know the total before checkout.",
@@ -277,6 +295,8 @@ const copy = {
         {
           id: "mariles",
           title: "Mariles — Online Tutoring Marketplace",
+          mobileTitle: "Mariles",
+          mobileCaption: "Online tutoring",
           domain: "Web Development",
           problem:
             "Students struggle to find trusted private tutors, with no transparent pricing, reviews, or standardized payments.",
@@ -295,6 +315,8 @@ const copy = {
         {
           id: "jemuran",
           title: "Jemuran Otomatis — Smart Clothesline",
+          mobileTitle: "Jemuran Otomatis",
+          mobileCaption: "Smart clothesline",
           domain: "Internet of Things",
           problem:
             "Clothes left hanging get soaked in the rain, and retracting them by hand is easy to forget.",
@@ -313,6 +335,8 @@ const copy = {
         {
           id: "khay",
           title: "Khay Brownies — Brand & Catalog Site",
+          mobileTitle: "Khay Brownies",
+          mobileCaption: "Product catalog",
           domain: "Web Development",
           problem:
             "A home brownies business needed a digital presence to showcase its products and story.",
@@ -331,6 +355,8 @@ const copy = {
         {
           id: "undangan",
           title: "Indonesian Invitation Extraction",
+          mobileTitle: "Invitation Extraction",
+          mobileCaption: "Document extraction",
           domain: "Artificial Intelligence",
           problem:
             "Official invitation letters were filed by hand, and varied layouts plus low-quality scans made the process slow and error-prone.",
@@ -437,6 +463,8 @@ const copy = {
       projects: [{
         id: "dr67coffe",
         title: "DR67COFFE — Promo Kopi Gayo",
+        mobileTitle: "DR67COFFE",
+        mobileCaption: "Film promo kopi",
         domain: "Motion Design",
         demo: "",
         source: "",
@@ -447,6 +475,8 @@ const copy = {
       }, {
         id: "khay-promo",
         title: "Khay Brownies · Video Promosi",
+        mobileTitle: "Khay Brownies",
+        mobileCaption: "Film promosi produk",
         domain: "Motion Design",
         demo: "",
         source: "",
@@ -471,6 +501,8 @@ const copy = {
         {
           ...tezaInvitation,
           title: "Teza & Caca · Undangan Pernikahan",
+          mobileTitle: "Teza & Caca",
+          mobileCaption: "Undangan pernikahan",
           solution: "Undangan pernikahan ramah seluler dengan animasi pembuka, detail acara, lokasi, dan kolom ucapan.",
           contribution: "Membangun antarmuka undangan, animasi pembuka, dan navigasi antarbagian.",
           imageAlt: "Undangan pernikahan Teza dan Caca dengan bingkai tirai hijau dan emas",
@@ -478,6 +510,8 @@ const copy = {
         {
           id: "hauhaubetta",
           title: "Hauhaubetta — Situs Breeder Ikan Cupang",
+          mobileTitle: "Hauhaubetta",
+          mobileCaption: "Galeri ikan cupang",
           domain: "Web Development",
           solution:
             "Situs breeder cupang dari Pekanbaru dengan galeri halfmoon interaktif, arsip kontes, dan tautan untuk bertanya lewat WhatsApp.",
@@ -494,6 +528,8 @@ const copy = {
         {
           id: "bantuin",
           title: "Bantuin - Platform Penyusun Spesifikasi Website",
+          mobileTitle: "Bantuin",
+          mobileCaption: "Perencanaan website",
           domain: "Web Development",
           problem:
             "Pemilik ide bisnis sering kesulitan mengubah brief menjadi rencana website yang jelas, terstruktur, dan siap dikerjakan.",
@@ -511,6 +547,8 @@ const copy = {
         {
           id: "zaustory",
           title: "Zaustory - Fotografi Olahraga & Event",
+          mobileTitle: "Zaustory",
+          mobileCaption: "Fotografi olahraga",
           domain: "Web Development",
           problem:
             "Fotografer olahraga dan event membutuhkan situs khusus untuk menampilkan album foto dan memudahkan pengunjung menghubunginya.",
@@ -529,6 +567,8 @@ const copy = {
         {
           id: "lunemira",
           title: "Lunemira - Pendamping Siklus & Mood",
+          mobileTitle: "Lunemira",
+          mobileCaption: "Aplikasi siklus dan mood",
           domain: "iOS Development",
           problem:
             "Catatan siklus, perasaan sehari-hari, dan informasi perawatan diri sering tersebar di berbagai tempat.",
@@ -561,6 +601,8 @@ const copy = {
         {
           id: "danarapi",
           title: "Danarapi — Keuangan Pribadi, Web & iOS",
+          mobileTitle: "Danarapi",
+          mobileCaption: "Keuangan pribadi",
           domain: "Fullstack & iOS Development",
           problem:
             "Pencatatan pengeluaran, anggaran, dan tabungan di berbagai tempat membuat keuangan pribadi sulit dipantau.",
@@ -581,6 +623,8 @@ const copy = {
         {
           id: "seblakku",
           title: "SeblakKU — Racik Seblak Sesukamu",
+          mobileTitle: "SeblakKU",
+          mobileCaption: "Pemesanan seblak",
           domain: "Web Development",
           problem:
             "Pesanan seblak racikan memiliki banyak pilihan sehingga sulit membayangkan hasilnya dan mengetahui total harga sebelum checkout.",
@@ -599,6 +643,8 @@ const copy = {
         {
           id: "mariles",
           title: "Mariles — Marketplace Les Online",
+          mobileTitle: "Mariles",
+          mobileCaption: "Les online",
           domain: "Web Development",
           problem:
             "Siswa sulit menemukan guru les terpercaya, tanpa harga dan ulasan yang transparan serta pembayaran yang terstandar.",
@@ -617,6 +663,8 @@ const copy = {
         {
           id: "jemuran",
           title: "Jemuran Otomatis — Jemuran Pintar",
+          mobileTitle: "Jemuran Otomatis",
+          mobileCaption: "Jemuran pintar",
           domain: "Internet of Things",
           problem:
             "Jemuran yang dibiarkan di luar menjadi basah saat hujan, dan mengangkatnya secara manual mudah terlewat.",
@@ -635,6 +683,8 @@ const copy = {
         {
           id: "khay",
           title: "Khay Brownies — Situs Brand & Katalog",
+          mobileTitle: "Khay Brownies",
+          mobileCaption: "Katalog produk",
           domain: "Web Development",
           problem:
             "Usaha brownies rumahan membutuhkan kehadiran digital untuk menampilkan produk dan ceritanya.",
@@ -653,6 +703,8 @@ const copy = {
         {
           id: "undangan",
           title: "Ekstraksi Surat Undangan Indonesia",
+          mobileTitle: "Ekstraksi Undangan",
+          mobileCaption: "Ekstraksi dokumen",
           domain: "Artificial Intelligence",
           problem:
             "Surat undangan dinas diarsipkan secara manual; tata letak beragam dan hasil pindai berkualitas rendah membuatnya lambat dan rawan salah.",
