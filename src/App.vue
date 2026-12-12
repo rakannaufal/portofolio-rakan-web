@@ -751,8 +751,7 @@ watch(language, (nextLanguage) => {
     <nav class="site-nav" aria-label="Main navigation">
       <!-- Logo / Name -->
       <a href="#top" class="name-lockup" aria-label="M Rakan Naufal" @click="closeMobileMenu">
-        <img src="/logo.svg?v=2" alt="" width="34" height="34" />
-        <span>M Rakan Naufal</span>
+        <img :src="theme === 'dark' ? '/logo-dark.svg?v=3' : '/logo.svg?v=3'" alt="" width="68" height="32" />
       </a>
 
       <!-- Desktop Navigation Links -->

@@ -1885,20 +1885,15 @@ body::before {
 }
 
 .name-lockup img {
-  width: 34px;
-  height: 34px;
+  width: 68px;
+  height: auto;
+  aspect-ratio: 308 / 144;
   flex: none;
-  border-radius: 50%;
 }
 
 @media (max-width: 375px) {
   .name-lockup img {
-    width: 30px;
-    height: 30px;
-  }
-
-  .name-lockup span {
-    display: none;
+    width: 64px;
   }
 }
 
